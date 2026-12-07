@@ -1,0 +1,19 @@
+# java-edtech-domain-cutover
+
+> Java service for edtech course reminders and SPF DKIM DMARC domain onboarding.
+
+## What this repository proves
+
+User outcome: A runnable Java workflow that configures DNS, verifies a sending domain, and sends course deadline reminders.
+Use case: edtech-domain-cutover
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `InfraiClient`
+
+Infrai capabilities used: dns.domain.add, dns.record.upsert, email.domain.verify, email.send
+Runnable entry points: see README.md
+Verification sources: README.md local verification
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
